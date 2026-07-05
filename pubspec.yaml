@@ -1,0 +1,59 @@
+name: quizify
+description: Secure Smart Seamless Exams - BMS College of Engineering
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Backend
+  supabase_flutter: ^2.3.0
+
+  # UI & Animations
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+
+  # Widgets
+  percent_indicator: ^4.2.3
+  pin_code_fields: ^8.0.1
+
+  fl_chart: ^0.68.0
+
+  # State management & DI
+  provider: ^6.1.2
+  get_it: ^7.7.0
+
+  # Utilities
+  uuid: ^4.3.3
+  device_info_plus: ^10.1.0
+  package_info_plus: ^8.0.0
+  flutter_jailbreak_detection: ^1.1.0
+  shared_preferences: ^2.2.3
+  flutter_displaymode: ^0.7.0
+  csv: ^8.0.0
+  path_provider: ^2.1.5
+  share_plus: ^12.0.2
+  image_picker: ^1.2.2
+  connectivity_plus: ^7.1.1
+  kiosk_mode: ^0.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
